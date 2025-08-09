@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Hello boys!</p>
+
+    {% for x in z %}  
+    <img src = "{{x.image.url}}" alt="">
+    {% if x.name %}
+    <p>{{x.name}}</p>
+    <p>{{x.age}}</p>
+    {% else %}
+    <p>Blank</p>
+    {% endif %}
+    {% endfor %}
+    
+</body>
+</html>
